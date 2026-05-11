@@ -1,0 +1,125 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "services": "Services",
+    "about": "About Us",
+    "contact": "Contact",
+    "cart": "Cart",
+    "admin": "Admin"
+  },
+  "home": {
+    "hero_title": "Premium Furniture for Every Space",
+    "hero_subtitle": "Comfort, Quality & Style — All Under One Roof",
+    "hero_cta": "Shop Now",
+    "hero_contact": "Contact Us",
+    "featured_title": "Featured Products",
+    "categories_title": "Shop by Category",
+    "brands_title": "Our Brand Partners",
+    "why_title": "Why Choose S.M.S Furniture?",
+    "services_title": "Our Services"
+  },
+  "products": {
+    "title": "Our Products",
+    "filter": "Filter",
+    "all": "All",
+    "sort": "Sort By",
+    "price_low": "Price: Low to High",
+    "price_high": "Price: High to Low",
+    "add_cart": "Add to Cart",
+    "buy_now": "Buy Now",
+    "in_stock": "In Stock",
+    "out_stock": "Out of Stock",
+    "emi": "EMI Available",
+    "description": "Description",
+    "brand": "Brand"
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "remove": "Remove",
+    "continue": "Continue Shopping"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "address": "Delivery Address",
+    "emi_option": "Pay via EMI",
+    "pay_now": "Pay Now",
+    "order_summary": "Order Summary",
+    "emi_note": "EMI available on orders above ₹5,000. Terms apply."
+  },
+  "orders": {
+    "title": "My Order",
+    "track": "Track Order",
+    "status": "Order Status",
+    "payment": "Payment Status",
+    "placed": "Order Placed",
+    "processing": "Processing",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled",
+    "paid": "Paid",
+    "pending": "Pending",
+    "failed": "Failed"
+  },
+  "services": {
+    "title": "Our Services",
+    "repair": "Furniture Repairing",
+    "repair_desc": "Professional repairing services for all types of furniture.",
+    "polish": "Furniture Polishing",
+    "polish_desc": "Enhance and restore your furniture with quality polishing services.",
+    "custom": "Customized Furniture",
+    "custom_desc": "Furniture designed according to your style, requirement, and available space.",
+    "delivery": "Home Delivery",
+    "delivery_desc": "Safe and fast home delivery services available.",
+    "install": "Installation Services",
+    "install_desc": "Professional installation and setup support for furniture products.",
+    "emi": "EMI Facility",
+    "emi_desc": "Easy EMI options available on selected products."
+  },
+  "about": {
+    "title": "About S.M.S Furniture",
+    "established": "Established in 2005",
+    "desc": "S.M.S Furniture is a trusted name in premium home and office furniture solutions in Kanpur. Owned and managed by Sunita Srivastava, our showroom is committed to delivering customer satisfaction through genuine branded products, affordable pricing, customized solutions, and reliable services.",
+    "vision_title": "Our Vision",
+    "vision": "To become the most trusted and preferred furniture destination by delivering quality products, innovative designs, and exceptional customer service.",
+    "owner": "Sunita Srivastava",
+    "owner_title": "Owner & Manager"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "address": "Address",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "map": "Find Us on Map",
+    "address_value": "1-2/46, Keshavpuram, Kalyanpur, Cylinder Chauraha, In Front of Panchwati Park, Kanpur, Uttar Pradesh",
+    "whatsapp_chat": "Chat on WhatsApp",
+    "call_now": "Call Now"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "add_product": "Add Product",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "logout": "Logout",
+    "total_orders": "Total Orders",
+    "total_revenue": "Total Revenue",
+    "total_products": "Total Products"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "success": "Success!",
+    "rupee": "₹",
+    "tagline": "Comfort, Quality & Style — All Under One Roof"
+  }
+}
